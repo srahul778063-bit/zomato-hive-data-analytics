@@ -1,0 +1,6 @@
+{
+  "name": "Zomato Hive Data Analysis PRD",
+  "description": "Product Requirements Document and technical specification for Zomato Restaurant Data Analysis using Apache Hive, HDFS, and Tez.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
